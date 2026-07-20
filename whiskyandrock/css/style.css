@@ -1,0 +1,120 @@
+:root {
+    --cor-primaria: #e7b555;
+    --cor-fundo: #370303;
+    --font-principal: 'Arial', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #181818;
+    font-family: var(--font-principal);
+    color: var(--cor-primaria);
+}
+
+nav {
+    background-color: #370303;
+    width: 90%;
+    margin: 0 auto;
+    border-radius: 15px;
+    padding-bottom: 15px;
+    height: 80px;
+    color: #e7b555;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+button {
+    border-radius: 15px;
+    padding: 20px;
+    font-family: var(--font-principal);
+    color: var(--cor-primaria);
+    background: #370303;
+    background: linear-gradient(90deg, rgba(55, 3, 3, 1) 0%, rgba(24, 24, 24, 1) 100%);
+}
+
+.menu_header {
+    display: flex;
+}
+
+.menu_header ul {
+    display: flex;
+}
+
+.menu_header ul li {
+    list-style: none;
+    display: flex;
+    padding: 10px;
+}
+
+.menu_header ul li a {
+    text-decoration: none;
+    color: var(--cor-primaria);
+}
+.section_principal {
+    width: 90%;
+    height: 450px;
+    border-radius: 15px;
+    margin: 5px auto;
+    background-color: #370303;
+}
+.section-banner {
+    color: var(--cor-primaria);
+}
+.pos-banner {
+    text-align: center;
+    font-size: 1.8rem;
+}
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin: 0 auto;
+    
+}
+#cont {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--cor-fundo);
+    margin: 20px;
+    border-radius: 25px;
+    flex-direction: column;
+    
+}
+#cont_lugar {
+    
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    top: 580px;
+    z-index: 1;
+    
+}
+#cont h2 {
+    color: #000;
+}
+.fist {
+    background-color: gold;
+    left: 10px;
+}
+.second {
+    background-color: silver;
+    left: 430px;
+}
+.third {
+    background-color: #cd7f32;
+    right: 310px;
+}
+#cont_img {
+    width: 120px;
+    height: 250px;
+    margin-top: 10px;
+}
